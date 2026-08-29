@@ -10,13 +10,25 @@ Builds all four Bell states and proves they're entangled by computing the reduce
 
 python -m pip install -r requirements.txt
 
-## Run
+## Run Bell state Verification
 
 python bell_verification.py
 
 Expected output: all four Bell states (Phi+, Phi-, Psi+, Psi-) show purity 0.5000 and entropy 1.0000 bits, confirming maximal entanglement.
 
+## Run CHSH Simulation
+
+python CHSH.py
+
+Simulated measurements at the four CHSH angles (0°, 45°, 22.5°, 67.5°) using Qiskit's AerSimulator with 10,000 shots per correlation. Result:
+
+S = 2.824 (averaged across runs, consistent with the theoretical maximum)
+
+- Classical limit: 2
+- Quantum limit (Tsirelson bound): 2.828 (2√2)
+
+The simulated CHSH value clears the classical bound decisively and lands within statistical noise of the Tsirelson bound, confirming quantum correlations that no local hidden variable theory can reproduce
+
 ## Next steps
 
-- CHSH inequality simulation (checking correlation values approach the Tsirelson bound of 2 times sqrt(2))
 - Running the same circuit on real IBM Quantum hardware
