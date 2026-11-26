@@ -20,9 +20,9 @@ Expected output: all four Bell states (Phi+, Phi-, Psi+, Psi-) show purity 0.500
 
 python CHSH.py
 
-Simulated measurements at the four CHSH angles (0°, 45°, 22.5°, 67.5°) using Qiskit's AerSimulator with 10,000 shots per correlation. Result:
+Simulated measurements at the four CHSH angles (0°, 45°, 22.5°, 67.5°) using Qiskit's AerSimulator with 10,00 shots per correlation. Result:
 
-S = 2.824 (averaged across runs, consistent with the theoretical maximum)
+S = 2.8373 (averaged across runs, consistent with the theoretical maximum)
 
 - Classical limit: 2
 - Quantum limit (Tsirelson bound): 2.828 (2√2)
